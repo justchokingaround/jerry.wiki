@@ -64,6 +64,7 @@ Cargo.toml dependencies:
 [dependencies]
 clap = { version = "4.4.18", features = ["derive"] }
 crunchyroll-rs = "0.8.2"
+tokio = { version = "1", features = ["full"] }
 ```
 
 and jerry cfg:
