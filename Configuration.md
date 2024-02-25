@@ -99,23 +99,23 @@ history_file=~/.config/jerry/foo.bar
 ## Rofi
 
 - The `use_external_menu` variable is used to tell jerry whether to use rofi or fzf as the selection menu
-- By default, this value is set to `0` (meaning fzf will be used)
+- By default, this value is set to `false` (meaning fzf will be used)
 - The purpose of this feature is to allow you to use rofi as the selection menu, which will allow you to use the script without having to launch a terminal windows
 - Make sure you have `rofi` installed
-- Accepted values are `0` and `1`
+- Accepted values are `false` and `true`
 
 Example:
 
 ```sh
-use_external_menu=1
+use_external_menu=true
 ```
 
 ## Image Preview
 
 - The `image_preview` variable is used to set the default image preview feature for jerry to use
-- By default, this value is set to `0`
+- By default, this value is set to `false`
 - The image preview feature allows you to preview the posters of movies and tv shows during the selection process
-- Accepted values are `0` and `1`
+- Accepted values are `false` and `true`
 - To use this feature:
 
   - Using fzf:
@@ -131,14 +131,14 @@ use_external_menu=1
 Example using fzf:
 
 ```sh
-image_preview=1
+image_preview=true
 ```
 
 Example using rofi (with a custom theme):
 
 ```sh
-use_external_menu=1
-image_preview=1
+use_external_menu=true
+image_preview=true
 image_config_path=~/.config/rofi/styles/launcher.rasi
 ```
 
@@ -152,7 +152,6 @@ ueberzug_y=$(($(tput lines) / 10))
 ueberzug_max_width=100
 ueberzug_max_height=100
 ueberzug_output=sixel
-
 ```
 
 ## Dub
