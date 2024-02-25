@@ -12,6 +12,7 @@
 10. <a href="#player-arguments">Player Arguments</a>
 11. <a href="#manga">Manga</a>
 12. <a href="#json-output">JSON Output</a>
+13. <a href="#discord-rpc">Discord RPC</a>
 
 ## Introduction
 
@@ -220,4 +221,53 @@ Example:
 
 ```sh
 json_output=1
+```
+
+## Discord RPC
+<!-- 
+discord_presence=false
+presence_script_path="jerrydiscordpresence.py" -->
+
+- The `discord_presence` variable is used to either enable or disable the discord rpc feature
+- By default, this value is set to `false`
+- Accepted values are `true` and `false`
+
+Example:
+
+```sh
+discord_presence=true
+```
+
+- The `presence_script_path` variable is used to set the default path to the discord rpc script
+- By default, this value is set to `jerrydiscordpresence.py`
+- You can set this variable to any valid path to the script
+
+Example:
+
+```sh
+presence_script_path=~/.config/jerry/discordpresence.py
+```
+
+The jerrydiscordpresence.py script can be found in the jerry repository.
+The script requires the `pypresence` and `httpx` packages to be installed. You can install it by running the following command:
+
+Linux:
+```sh
+pip install --break-dependencies pypresence httpx
+sudo curl -sL github.com/justchokingaround/jerry/raw/main/jerrydiscordpresence.py -o /usr/local/bin/jerrydiscordpresence.py &&
+sudo chmod +x /usr/local/bin/jerrydiscordpresence.py
+```
+
+macOS:
+```sh
+pip install pypresence httpx
+curl -sL github.com/justchokingaround/jerry/raw/main/jerrydiscordpresence.py -o /usr/local/bin/jerrydiscordpresence.py &&
+chmod +x /usr/local/bin/jerrydiscordpresence.py
+```
+
+Windows:
+```sh
+py -m pip install pypresence httpx
+curl -sL github.com/justchokingaround/jerry/raw/main/jerrydiscordpresence.py -o /usr/bin/jerrydiscordpresence.py
+chmod +x /usr/bin/jerrydiscordpresence.py
 ```
