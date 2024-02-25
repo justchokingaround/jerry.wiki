@@ -58,6 +58,14 @@ async fn get_m3u8url(crunchyroll: &Crunchyroll, cli: &Cli) -> Result<(), Box<dyn
 }
 ```
 
+Cargo.toml dependencies:
+
+```rs
+[dependencies]
+clap = { version = "4.4.18", features = ["derive"] }
+crunchyroll-rs = "0.8.2"
+```
+
 and jerry cfg:
 
 ```
